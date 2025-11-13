@@ -1,0 +1,35 @@
+# 源代码（只发布编译后的）
+src/
+*.ts
+!*.d.ts
+
+# 配置文件
+tsconfig.json
+.npmignore
+
+# 开发文件
+node_modules/
+.git/
+.gitignore
+.DS_Store
+
+# 测试和示例
+test/
+tests/
+*.test.js
+*.spec.js
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+npm-debug.log*
+
+# 临时文件
+*.tmp
+.env
+.env.local
