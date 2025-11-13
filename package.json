@@ -6,7 +6,7 @@
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
   "bin": {
-    "weather-mcp-server": "./build/index.js"
+    "weather-wttr-mcp": "./build/index.js"
   },
   "exports": {
     ".": {
