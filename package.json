@@ -1,6 +1,6 @@
 {
   "name": "weather-wttr-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "基于 wttr.in 的天气 MCP 服务器",
   "type": "module",
   "main": "./build/index.js",
@@ -35,7 +35,7 @@
   ],
   "author": "caiyili <cscaiyili@qq.com>",
   "license": "MIT",
-    "repository": {
+  "repository": {
     "type": "git",
     "url": "https://github.com/caiyili/weather-wttr-mcp.git"
   },
